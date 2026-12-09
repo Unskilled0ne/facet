@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `facet` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # facet
 
 **API responses built from a field allowlist — excessive data exposure proven blocked both ways in CI.**
